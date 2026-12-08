@@ -272,7 +272,8 @@
         "Dr. Jeffrey D. Rimer"
       ],
       "bio": "Research: Biomaterials, Pathological Crystallization, Microfluidics, Surface Characterization.",
-      "image": "public/images/vraj_chauhan.webp"
+      "image": "public/images/vraj_chauhan.webp",
+      "is_former": true
     },
     {
       "id": "shivraj_kotkar",
@@ -363,7 +364,8 @@
         "Dr. Jeffrey D. Rimer"
       ],
       "bio": "Research: Organic Crystallization: Molecular Mechanisms & Polymorph Control.",
-      "image": "public/images/manasa_yerragunta.webp"
+      "image": "public/images/manasa_yerragunta.webp",
+      "is_former": true
     },
     {
       "id": "amir_kashkooli",
@@ -374,7 +376,8 @@
         "Dr. Alamgir Karim"
       ],
       "bio": "Research: Polyelectrolyte Complexes.",
-      "image": "public/images/amir_kashkooli.jpg"
+      "image": "public/images/amir_kashkooli.jpg",
+      "is_former": true
     },
     {
       "id": "saniya_zafar",
