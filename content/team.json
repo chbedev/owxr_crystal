@@ -260,7 +260,8 @@
         "Dr. T. Randall Lee"
       ],
       "bio": "Research: glycine, polymorph, layered double hydroxides, template, 2D materials.",
-      "image": "public/images/dang_buu_tran.jpg"
+      "image": "public/images/dang_buu_tran.jpg",
+      "is_former": true
     },
     {
       "id": "vraj_chauhan",
