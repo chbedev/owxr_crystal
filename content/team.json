@@ -236,7 +236,8 @@
         "Dr. T. Randall Lee"
       ],
       "bio": "Research: Metal Oxide-Based Nanoparticles as Nucleation Templates.",
-      "image": "public/images/supawitch_hoijang.jpg"
+      "image": "public/images/supawitch_hoijang.jpg",
+      "is_former": true
     },
     {
       "id": "si_li",
