@@ -157,7 +157,8 @@
         "Dr. Alamgir Karim"
       ],
       "bio": "Research: Polyelectrolyte, Complex Coacervade, Encapsulation Platform.",
-      "image": "public/images/julia_sabadini.webp"
+      "image": "public/images/julia_sabadini.webp",
+      "is_former": true
     },
     {
       "id": "melissa_gonzalez",
