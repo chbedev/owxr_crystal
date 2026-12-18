@@ -436,6 +436,28 @@
       "name": "Dilshan Y. Kumarage",
       "image": "/public/images/headshot.jpeg",
       "role": "Graduate Student"
+    },
+    {
+      "is_former": false,
+      "name": "Dr. Jeetain Mittal",
+      "is_pi": true,
+      "university": "Texas A&M University",
+      "current_position": "",
+      "end_date": "",
+      "department": "Department of Chemistry",
+      "role": "Co-Principal Investigator",
+      "title_detail": "Kenneth R. Hall Professor, Artie McFerrin Department of Chemical Engineering Professor\n\n",
+      "tags": [
+        "Molecular simulations and statistical thermodynamics",
+        "Molecular mechanisms and design of crystallization modifiers",
+        "Tautomerism and protonation effects on crystal growth",
+        "Biomolecular phase separation",
+        "Nanoparticle self-assembly and superlattice design"
+      ],
+      "website": "https://jeetain.wixsite.com/mittal-lab",
+      "id": "mittal",
+      "image": "/public/images/jeetain.jpg",
+      "email": "jeetain@tamu.edu"
     }
   ]
 }
